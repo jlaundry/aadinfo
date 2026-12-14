@@ -1961,10 +1961,7 @@
 | Teams Telephony Administrator | microsoft.teams/callQuality/allProperties/read |
 | Teams Telephony Administrator | microsoft.teams/voice/allProperties/allTasks |
 | Tenant Creator | microsoft.directory/tenantManagement/tenants/create |
-| Tenant Governance Administrator | microsoft.directory/crossTenantAccessPolicy/basic/update |
 | Tenant Governance Administrator | microsoft.directory/crossTenantAccessPolicy/default/standard/read |
-| Tenant Governance Administrator | microsoft.directory/crossTenantAccessPolicy/partners/create |
-| Tenant Governance Administrator | microsoft.directory/crossTenantAccessPolicy/partners/delete |
 | Tenant Governance Administrator | microsoft.directory/crossTenantAccessPolicy/partners/standard/read |
 | Tenant Governance Administrator | microsoft.directory/crossTenantAccessPolicy/standard/read |
 | Tenant Governance Administrator | microsoft.directory/signInReports/allProperties/read |
@@ -2505,7 +2502,7 @@
 | microsoft.directory/contracts/allProperties/allTasks | Global Administrator |
 | microsoft.directory/contracts/standard/read | AI Reader, Directory Readers, User |
 | microsoft.directory/crossTenantAccessPolicy/allowedCloudEndpoints/update | Global Administrator, Security Administrator, Teams Administrator |
-| microsoft.directory/crossTenantAccessPolicy/basic/update | Global Administrator, Security Administrator, Tenant Governance Administrator |
+| microsoft.directory/crossTenantAccessPolicy/basic/update | Global Administrator, Security Administrator |
 | microsoft.directory/crossTenantAccessPolicy/default/b2bCollaboration/update | Global Administrator, Security Administrator |
 | microsoft.directory/crossTenantAccessPolicy/default/b2bDirectConnect/update | Global Administrator, Security Administrator |
 | microsoft.directory/crossTenantAccessPolicy/default/crossCloudMeetings/update | Global Administrator, Security Administrator, Teams Administrator |
@@ -2513,9 +2510,9 @@
 | microsoft.directory/crossTenantAccessPolicy/default/tenantRestrictions/update | Global Administrator, Security Administrator |
 | microsoft.directory/crossTenantAccessPolicy/partners/b2bCollaboration/update | Global Administrator, Security Administrator |
 | microsoft.directory/crossTenantAccessPolicy/partners/b2bDirectConnect/update | Global Administrator, Security Administrator |
-| microsoft.directory/crossTenantAccessPolicy/partners/create | Global Administrator, Security Administrator, Teams Administrator, Tenant Governance Administrator |
+| microsoft.directory/crossTenantAccessPolicy/partners/create | Global Administrator, Security Administrator, Teams Administrator |
 | microsoft.directory/crossTenantAccessPolicy/partners/crossCloudMeetings/update | Global Administrator, Security Administrator, Teams Administrator |
-| microsoft.directory/crossTenantAccessPolicy/partners/delete | Global Administrator, Security Administrator, Tenant Governance Administrator |
+| microsoft.directory/crossTenantAccessPolicy/partners/delete | Global Administrator, Security Administrator |
 | microsoft.directory/crossTenantAccessPolicy/partners/identitySynchronization/basic/update | Global Administrator, Security Administrator |
 | microsoft.directory/crossTenantAccessPolicy/partners/identitySynchronization/create | Global Administrator, Security Administrator |
 | microsoft.directory/crossTenantAccessPolicy/partners/identitySynchronization/standard/read | Global Administrator, Global Reader, Security Administrator |

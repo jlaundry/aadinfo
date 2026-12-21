@@ -2443,7 +2443,7 @@
       "resourceScopes": [
         "/"
       ],
-      "richDescription": "Users in this role can enable, disable, and delete devices in Microsoft Entra ID and read Windows 10 BitLocker keys (if present) in the Azure portal. The role does not grant permissions to manage any other properties on the device.",
+      "richDescription": "Assign the Cloud Device Administrator role to users who need to do the following tasks:\n- Enable, disable, and delete devices in Microsoft Entra ID.\n- Update extensionAttribute1 through extensionAttribute15 on devices.\n- Read Windows 10 BitLocker keys (if present) in the Azure portal.",
       "rolePermissions": [
         {
           "allowedResourceActions": [
@@ -2461,6 +2461,9 @@
             "microsoft.directory/devices/delete",
             "microsoft.directory/devices/disable",
             "microsoft.directory/devices/enable",
+            "microsoft.directory/devices/extensionAttributeSet1/update",
+            "microsoft.directory/devices/extensionAttributeSet2/update",
+            "microsoft.directory/devices/extensionAttributeSet3/update",
             "microsoft.directory/devices/permissions/update",
             "microsoft.directory/deviceTemplates/owners/read",
             "microsoft.directory/deviceTemplates/owners/update",
@@ -6256,7 +6259,7 @@
       "inheritsPermissionsFrom@odata.context": "https://graph.microsoft.com/beta/$metadata#roleManagement/directory/roleDefinitions('c0c46a03-c257-4f91-ab71-3c7e59c89d97')/inheritsPermissionsFrom",
       "isBuiltIn": true,
       "isEnabled": true,
-      "isPrivileged": false,
+      "isPrivileged": true,
       "resourceScopes": [
         "/"
       ],
@@ -6298,7 +6301,7 @@
       "inheritsPermissionsFrom@odata.context": "https://graph.microsoft.com/beta/$metadata#roleManagement/directory/roleDefinitions('311877b7-9a2e-4337-81c2-068a250eaa22')/inheritsPermissionsFrom",
       "isBuiltIn": true,
       "isEnabled": true,
-      "isPrivileged": false,
+      "isPrivileged": true,
       "resourceScopes": [
         "/"
       ],
@@ -6333,7 +6336,7 @@
       "inheritsPermissionsFrom@odata.context": "https://graph.microsoft.com/beta/$metadata#roleManagement/directory/roleDefinitions('1dae4b79-8aea-40ab-9ad0-30d3ab1fa9c1')/inheritsPermissionsFrom",
       "isBuiltIn": true,
       "isEnabled": true,
-      "isPrivileged": false,
+      "isPrivileged": true,
       "resourceScopes": [
         "/"
       ],

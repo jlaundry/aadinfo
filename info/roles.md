@@ -454,6 +454,9 @@
 | Cloud Device Administrator | microsoft.directory/devices/delete |
 | Cloud Device Administrator | microsoft.directory/devices/disable |
 | Cloud Device Administrator | microsoft.directory/devices/enable |
+| Cloud Device Administrator | microsoft.directory/devices/extensionAttributeSet1/update |
+| Cloud Device Administrator | microsoft.directory/devices/extensionAttributeSet2/update |
+| Cloud Device Administrator | microsoft.directory/devices/extensionAttributeSet3/update |
 | Cloud Device Administrator | microsoft.directory/devices/permissions/update |
 | Cloud Device Administrator | microsoft.directory/signInReports/allProperties/read |
 | Cloud Device Administrator | microsoft.office365.serviceHealth/allEntities/allTasks |
@@ -2566,9 +2569,9 @@
 | microsoft.directory/devices/delete | Cloud Device Administrator, Intune Administrator, Windows 365 Administrator |
 | microsoft.directory/devices/disable | Cloud Device Administrator, Intune Administrator, User, Windows 365 Administrator |
 | microsoft.directory/devices/enable | Cloud Device Administrator, Intune Administrator, Windows 365 Administrator |
-| microsoft.directory/devices/extensionAttributeSet1/update | Device Managers, Intune Administrator, Windows 365 Administrator |
-| microsoft.directory/devices/extensionAttributeSet2/update | Device Managers, Intune Administrator, Windows 365 Administrator |
-| microsoft.directory/devices/extensionAttributeSet3/update | Device Managers, Intune Administrator, Windows 365 Administrator |
+| microsoft.directory/devices/extensionAttributeSet1/update | Cloud Device Administrator, Device Managers, Intune Administrator, Windows 365 Administrator |
+| microsoft.directory/devices/extensionAttributeSet2/update | Cloud Device Administrator, Device Managers, Intune Administrator, Windows 365 Administrator |
+| microsoft.directory/devices/extensionAttributeSet3/update | Cloud Device Administrator, Device Managers, Intune Administrator, Windows 365 Administrator |
 | microsoft.directory/devices/memberOf/read | Device Managers, Directory Readers, User |
 | microsoft.directory/devices/permissions/update | Cloud Device Administrator, Global Administrator |
 | microsoft.directory/devices/registeredOwners/read | Device Managers, Directory Readers, User |
